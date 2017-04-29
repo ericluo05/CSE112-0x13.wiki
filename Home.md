@@ -48,7 +48,7 @@ Testing
 ===
 End-to-end testing with Nightwatch
 ---
-Blah
+command: nightwatch / npm run e2e
 
 Unit testing with Mocha
 ---
