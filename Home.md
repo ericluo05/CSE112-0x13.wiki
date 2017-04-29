@@ -48,7 +48,7 @@ Testing
 ===
 End-to-end testing with Nightwatch
 ---
- Launch local server first
+ Launch local server first.
  command: nightwatch / npm run e2e
 
 Unit testing with Mocha
