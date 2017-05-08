@@ -44,8 +44,9 @@ has different variations
 3. Safari - "npm run e2e_e2e_safari" **Mac Only
 4. Edge - "npm run e2e_edge"  **Windows Only
 5. Internet Explorer - "npm run e2e_ie" **Windows Only, Not available for Win 10.
-1.Make sure you fix ALL the errors from Stylelint and ESLint, OTHERWISE TRAVIS_CI WON'T PASS and CodeClimate won't be happy
-1.Make sure you fix ALL the errors from Stylelint and ESLint, OTHERWISE TRAVIS_CI WON'T PASS and CodeClimate won't be happy1.Make sure you fix ALL the errors from Stylelint and ESLint, OTHERWISE TRAVIS_CI WON'T PASS and CodeClimate won't be happy
+---
+Make sure you fix ALL the errors from Stylelint and ESLint, OTHERWISE TRAVIS_CI WON'T PASS and CodeClimate won't be happy
+---
 
 
 1. To ensure a smooth merge into develop, you want to either merge the develop branch into your feature branch, or rebase your feature branch on top of develop. For a cleaner looking git graph, we'll rebase: git rebase develop
