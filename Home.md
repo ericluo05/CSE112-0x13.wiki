@@ -29,9 +29,12 @@ Before you push/commit, make sure that your code passes the following tests depe
 n what you are adding/modifying:
 1. CSS - Stylelint Test,  run "npm run stylelint"
 2. Javascript - ESLint Test, run "npm run eslint", this will fix some lintings for you, but not all
-Running the command "gulp" will automatically run StyleLint, ESLint, generate API docs.
+3. Running the command "gulp" will automatically run StyleLint, ESLint, generate API docs.
 
 Unit Test - "npm test"
+1. You will be able to see the coverage overview at the end of the test
+2. You can see coverage per file by opening the coverage web page in"coverage/lcov-report/index.html"
+
 **For API Test and End-to-End test, make sure to run the local server first through "npm start"
 API Test - use Postman
 End-to-End: use Nightwatch
