@@ -28,7 +28,9 @@ Preparing for pull requests
 Before you push/commit, make sure that your code passes the following tests depending o
 n what you are adding/modifying:
 CSS - Stylelint Test,  run "npm run stylelint" ------
-Javascript - ESLint Test, run "npm run eslint" ------
+Javascript - ESLint Test, run "npm run eslint", this will fix some lintings for you, but not all------
+
+Running the command "gulp" will automatically run StyleLint, ESLint, generate API docs.
 
 Unit Test - "npm test"
 **For API Test and End-to-End test, make sure to run the local server first through "npm start"
