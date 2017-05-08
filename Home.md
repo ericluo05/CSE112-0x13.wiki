@@ -25,6 +25,25 @@ Making changes
 
 Preparing for pull requests
 ---
+Before you push/commit, make sure that your code passes the following tests depending o
+n what you are adding/modifying:
+CSS - Stylelint Test,  run "npm run stylelint"
+Javascript - ESLint Test, run "npm run eslint"
+
+Unit Test - "npm test"
+**For API Test and End-to-End test, make sure to run the local server first through "npm start"
+API Test - use Postman
+End-to-End: use Nightwatch
+has different variations
+1. Chrome - "npm run e2e"
+2. Firefox - "npm run e2e_ff" or "npm run e2e_firefox"
+3. Safari - "npm run e2e_e2e_safari" **Mac Only
+4. Edge - "npm run e2e_edge"  **Windows Only
+5. Internet Explorer - "npm run e2e_ie" **Windows Only, Not available for Win 10.
+MAKE SURE YOU FIX ALL THE ERRORS, OTHERWISE TRAVIS_CI WON'T PASS
+
+
+
 1. To ensure a smooth merge into develop, you want to either merge the develop branch into your feature branch, or rebase your feature branch on top of develop. For a cleaner looking git graph, we'll rebase: git rebase develop
 1. If there are any merge conflicts (which can be viewed with git status), manually resolve the conflicts with your editor of choice.
 1. Once all is done, commit and push to your branch.
@@ -42,19 +61,8 @@ Development
 ===
 Updating UI elements in the front end
 ---
-TODO
-***
-Testing
-===
-End-to-end testing with Nightwatch
----
- Launch local server first.
- command: nightwatch / npm run e2e
 
-Unit testing with Mocha
----
-Blah
 
-API testing with Postman
----
-Blah
+
+
+
