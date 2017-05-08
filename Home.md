@@ -38,8 +38,8 @@ Unit Test - "npm test"
 2. You can see coverage per file by opening the coverage web page in"coverage/lcov-report/index.html"
 
 **For API Test and End-to-End test, make sure to run the local server first through "npm start"
-API Test - use Postman
-End-to-End: use Nightwatch
+1.API Test - use Postman
+1.End-to-End: use Nightwatch
 has different variations
 1. Chrome - "npm run e2e"
 2. Firefox - "npm run e2e_ff" or "npm run e2e_firefox"
