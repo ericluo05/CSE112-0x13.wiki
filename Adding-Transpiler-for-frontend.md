@@ -1,4 +1,4 @@
-# Adding Transpiler from ES5 to ES6
+# Adding Transpiler from ES6 to ES5
 Based on the tutorial from [here](https://www.barbarianmeetscoding.com/blog/2016/02/21/start-using-es6-es2015-in-your-project-with-babel-and-gulp/)
 ## Install dependencies 
 **gulp**: (--save-dev save these packages as dependencies, under package.json)
