@@ -40,7 +40,7 @@ Unit Test - "npm test"
 ** For API Test and End-to-End test, make sure to run the local server first through "npm start"
 1. API Test - use Postman
 1. End-to-End: use Nightwatch
-has different variations
+ - has different variations
 1. Chrome - "npm run e2e"
 2. Firefox - "npm run e2e_ff" or "npm run e2e_firefox"
 3. Safari - "npm run e2e_e2e_safari" ** Mac Only
