@@ -4,7 +4,7 @@ Gulp  - "gulp <task>"
 * lint:js - lint javascript files 
 * lint:html - lint html files in public/html
 * lint:css - lint css files in public/css
-* lint, performs lint:js, lint:html and lint:css
+* lint -  performs lint:js, lint:html and lint:css
 
 2. Tests
 * mocha:unit - units tests in test/unit_test
