@@ -13,8 +13,9 @@ Gulp  - "gulp <task>"
 * test - run all mocha:* tests without generating code coverage info
 * coverage - run all tests and generate coverage info in console, can also view them in coverage/lcov-report
 
-3. API Doc Generation
-* Generated files are in doc/
+3. Documentation
+* doc - generate documentation for Javascript files in lib/ to  doc/lib-doc
+* api - generate api documentation for files in route/ to doc/api
 
 4. Babel Transpilation
 * build_clean - clear files in public/js
