@@ -18,7 +18,7 @@ Gulp  - "gulp <task>"
 * api - generate api documentation for files in route/ to doc/api
 
 4. Babel Transpilation
-* build_clean - clear files in public/js
+* build_clean - delete files in public/js
 * build - clear files in public/js and compile ES6 files in public/js_es6 to ES5 files and place them in public/js
 
 
