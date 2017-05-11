@@ -34,5 +34,5 @@ npm commands - "npm run <command>"
 * e2e_windows - run e2e tests on Chrome, Firefox, and Edge
 * e2e_mac - run e2e tests on Chrome, Firefox, and Safari
 
-
+---
 Feel free to add commands/gulp dependencies to improve your workflow (browser-sync, nodemon etc).
