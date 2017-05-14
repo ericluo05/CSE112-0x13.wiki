@@ -17,9 +17,15 @@ Gulp  - "gulp <task>"
 * doc - generate documentation for Javascript files in lib/ to  doc/lib-doc
 * api - generate api documentation for files in route/ to doc/api
 
-4. Babel Transpilation
-* build_clean - delete files in public/js
-* build - clear files in public/js and compile ES6 files in public/js_es6 to ES5 files and place them in public/js
+4. Builds
+* build_clean - delete build folder
+* build - make/update build folder by copying files from client folder
+* build --production    - same as build, but with compressions (minify css, uglify html etc)
+
+5. Development Utility
+* dev:backend - automatically restart server when modifications are made to files in the server folder
+* dev:frontend - currently has functionality of dev:backend + browser-sync that monitors changes in client folder, and copy new files to build folder, which then proc browser-sync to refresh the loaded page, port is 7000, not the default 3000, will probably remove the functionality of the dev:backend later when I have time
+*dev - same as frontend, monitor both client and server folder and perform appropriate action on changes to files
 
 
 npm commands - "npm run <command>"
