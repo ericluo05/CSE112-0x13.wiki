@@ -1,0 +1,1 @@
+*Heroku will only install packages from the "**dependencies**" pakcages, and not the "**devDependencies**" packages in package.json, thus everything used by gulp must be in dependencies.
