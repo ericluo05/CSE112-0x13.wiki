@@ -10,7 +10,7 @@ Environment variables
 ---
 * The following environment variables must exist and set to correct value: 
 * **NODE_ENV** - set to "production" to enable files compression (uglify html, minify image etc).
-* **MONGODB_URL** or **MONGOLAB_URI** -  MongoDB database connection url to use. MONGODB_URL will be used if both exist. You can make a free 500MB MongoDB database with mlab at https://mlab.com/.
+* **MONGODB_URL** or **MONGOLAB_URI** -  MongoDB database connection url to use. MONGODB_URL will be used if both exist. You can make a free 500MB MongoDB database with [mlab](https://mlab.com/).
 * [Optional] **PORT** - port number for the server, if not provided, 3000 will be used as default
 
 Development Configuration
