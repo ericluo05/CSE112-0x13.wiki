@@ -4,7 +4,7 @@ Production Environment Configuration
 ===
 Node Version
 ---
-* Node version must support ES2015/ES6. The project uses Node v7.0 as of 06/02/2017.
+* Node version must support ES2015/ES6. The project uses Node **v7.0** as of 06/02/2017.
 
 Environment variables 
 ---
