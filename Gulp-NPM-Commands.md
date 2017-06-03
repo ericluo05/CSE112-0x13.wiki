@@ -19,13 +19,13 @@ Gulp  - "gulp <task>"
 
 4. Builds
 * build_clean - delete build folder
-* build - make/update build folder by copying files from client folder
-* build --production    - same as build, but with compressions (minify css, uglify html etc)
+* build - make/update build folder by copying files from client folder, it uses envirnoment variable NODE_ENV to distinguish production/development environment, and will compress files if NODE_ENV is production.
 
 5. Development Utility
+* dev - dev:backend and dev:frontend combined
 * dev:backend - automatically restart server when modifications are made to files in the server folder
 * dev:frontend - currently has functionality of dev:backend + browser-sync that monitors changes in client folder, and copy new files to build folder, which then proc browser-sync to refresh the loaded page, port is 7000, not the default 3000, will probably remove the functionality of the dev:backend later when I have time
-* dev - same as frontend, monitor both client and server folder and perform appropriate action on changes to files
+
 
 
 npm commands - "npm run <command>"
