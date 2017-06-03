@@ -18,4 +18,4 @@ Development Configuration
 MongoDB
 ---
 * Each dev is required to have a MongoDB server running locally.The server will try to establish connection to MongoDB databaes at mongodb://localhost:27017/team0x13 
-* If a dev can't use local MongoDB server for whatever reason, they can also setup an environment variable called CUSTOMDB, and store the cloud database url in it.
+* If a dev can't use local MongoDB server for whatever reason, they can also setup an environment variable called **CUSTOMDB**, and store the cloud database url in it.
