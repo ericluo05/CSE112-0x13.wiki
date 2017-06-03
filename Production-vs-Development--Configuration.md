@@ -1,5 +1,3 @@
-Production vs Development Configuration
-===
 The config file is located in server/config/config.js
 
 Production Environment Configuration
