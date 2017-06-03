@@ -52,13 +52,4 @@ Pull requests:
 1. If any changes are requested by team members, fix them and push again.
 1. If all is well, one person can just merge it into develop by clicking merge on Github.
 
-***
-Development
-===
-Updating UI elements in the front end
----
-
-
-
-
 
