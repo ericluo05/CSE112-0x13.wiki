@@ -2,19 +2,19 @@
 
 * As a **form builder**, I want multipage forms so that I can make my clients sign legal wavers.
 
-* As a **company owner**, I want the ability to edit the color of the form so that it matches my company colors.
+* As a **form builder**, I want the ability to edit the color of the form so that it matches my company colors.
 
-* As a **company owner**, I want the ability to customize my form so that it matches my needs.
+* As a **form builder**, I want the ability to customize my form so that it matches my needs.
 
 * As a **user**, when I am told to enter my phone number I want to know what format I should enter it in so that it isn’t confusing.
 
-* As a **person filling out the form**, I want the form to tell me what the requested format is upon failure, so that I don’t have to try multiple formats.
+* As a **user**, I want the form to tell me what the requested format is upon failure, so that I don’t have to try multiple formats.
 
 * As a **form builder**, I want the ability to add more fields so that I can get additional information from my customers.
 
 * As a **form builder**, I want to add multiple colors, so I can have multi-colored schemes.
 
-* As an **executive**, I want a form that is as customizable as google forms, so that my investment in this tool is worth it.
+* As an **admin**, I want a form that is as customizable as google forms, so that my investment in this tool is worth it.
 
 * As a **form builder**, I want customizable fields (including multi-choice questions, restrictions on text in a field, checkbox fields) so that the form can better suit my needs.
 
@@ -28,7 +28,7 @@
 
 * As an **admin**, I want to see additional overall data on my customers, so that I can be more informed about my customers.
 
-* As a **form creator**, I want the ability to change the preview text on fields so that I can make them more formal.
+* As a **form builder**, I want the ability to change the preview text on fields so that I can make them more formal.
 
 * As an **admin**, I want the ability to change the colors of the website, so that it matches my company colors.
 
