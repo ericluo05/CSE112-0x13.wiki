@@ -1,4 +1,8 @@
 # Adding Transpiler from ES6 to ES5
+
+Currently because not all utilized browsers have full support for ES6 it is necessary to transpile client-side code to ES6 so that it runs on all browsers. This may eventually be fixed. A good way to find out is to look at [this]https://kangax.github.io/compat-table/es6/). 
+
+
 Based on the tutorial from [here](https://www.barbarianmeetscoding.com/blog/2016/02/21/start-using-es6-es2015-in-your-project-with-babel-and-gulp/)
 ## Install dependencies 
 **gulp**: (--save-dev save these packages as dependencies, under package.json)
