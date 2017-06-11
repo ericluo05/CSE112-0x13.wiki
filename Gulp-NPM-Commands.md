@@ -1,23 +1,32 @@
 Gulp  - "gulp <task>"
 ---
-1. Linters
-* lint:js - lint javascript files 
-* lint:html - lint html files in public/html
-* lint:css - lint css files in public/css
-* lint -  performs lint:js, lint:html and lint:css
+example usage: gulp lint:js
 
-2. Tests
-* mocha:unit - units tests in test/unit_test
-* mocha:route - routing tests in test/route_test
-* mocha:api - api tests in test/api_test
-* test - run all mocha:* tests without generating code coverage info
-* coverage - run all tests and generate coverage info in console, can also view them in coverage/lcov-report
+Linters
+--
+* **lint:js** - lint all javascript files in client/server/tests folders 
+* **lint:js:frontend** - lint all javascript files in client folder
+* **lint:js:backend** - lint all javascript files in server folder
+* **lint:js:test** - lint all javascript files in test folder
+* **lint:html** - lint html files in public/html
+* **lint:css** - lint css files in public/css
+* **lint** -  performs lint:js, lint:html and lint:css
 
-3. Documentation
-* doc - generate documentation for Javascript files in server/ to  doc/lib-doc
-* api - generate api documentation for files in server/routes/ to doc/api
+Tests
+--
+* **mocha:unit** - units tests in test/unit_test
+* **mocha:route** - routing tests in test/route_test
+* **mocha:api** - api tests in test/api_test
+* **test** - run all mocha:* tests without generating code coverage info
+* **coverage** - run all tests and generate coverage info in console, can also view them in coverage/lcov-report
 
-4. Builds
+Documentation
+--
+* **doc** - generate documentation for Javascript files in server/ to  doc/lib-doc
+* **api** - generate api documentation for files in server/routes/ to doc/api
+
+ Builds
+--
 * build_clean - delete build folder
 * build - make/update build folder by copying files from client folder, it uses envirnoment variable NODE_ENV to distinguish production/development environment, and will compress files if NODE_ENV is production.
 
