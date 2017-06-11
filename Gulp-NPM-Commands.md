@@ -29,7 +29,7 @@ Documentation
 Builds
 --
 * **build_clean** - delete build folder
-* **build** - make/update build folder by copying files from client folder, it uses envirnoment variable NODE_ENV to distinguish production/development environment, and will compress files if NODE_ENV is production.
+* **build** - make/update build folder by copying files from client folder, it uses envirnoment variable **NODE_ENV** to distinguish production/development environment, and will compress files if **NODE_ENV** is production. Refer to **Production vs Development** wiki page for more info.
 
 Development Utility
 --
@@ -37,18 +37,18 @@ Development Utility
 * **dev:backend** - automatically restart server when modifications are made to files in the server folder
 * **dev:frontend** - currently same as **dev**
 
-npm commands - "npm run <command>"
+npm commands - "npm run <command>" 
 ---
-* start - start server
-* test - run unit/api/routing tests and generate code coverage data, to see the data in the console, use "npm run coverage", or view them in coverage/lcov-report/index.html
-* coverage - show coverage data in the console
-* e2e_chrome - run e2e tests on Chrome
-* e2e_ff - run e2e tests on Firefox
-* e2e_safari - run e2e tests on Safari
-* e2e_edge - run e2e tests on Microsoft Edge
-* e2e_ie - run e2e tests on Internet Explorer
-* e2e_windows - run e2e tests on Chrome, Firefox, and Edge
-* e2e_mac - run e2e tests on Chrome, Firefox, and Safari
+* **start** - start server
+* **test** - run unit/api/routing tests and generate code coverage data, to see the data in the console, use "npm run coverage", or view them in coverage/lcov-report/index.html
+* **coverage** - show coverage data in the console
+* **e2e_chrome** - run e2e tests on Chrome
+* **e2e_ff** - run e2e tests on Firefox
+* **e2e_safari** - run e2e tests on Safari
+* **e2e_edge** - run e2e tests on Microsoft Edge
+* **e2e_ie** - run e2e tests on Internet Explorer
+* **e2e_windows** - run e2e tests on Chrome, Firefox, and Edge
+* **e2e_mac** - run e2e tests on Chrome, Firefox, and Safari
 
 ---
 Feel free to add commands/gulp dependencies to improve your workflow (browser-sync, nodemon etc).
