@@ -11,6 +11,7 @@ Linters
 * **lint:html** - lint html files in public/html
 * **lint:css** - lint css files in public/css
 * **lint** -  performs lint:js, lint:html and lint:css
+Caveat: **lint:js** is using eslint, and it is kinda broken in that it'll ignore files when not specified to be ignored, although **Webstorm** and **Code Climate** will still be able to detect these linting errors. client/test folder has a file called **.eslintrc.js** which configures individual linting rules for each folder that overwrites the rule from **.eslintrc.js** in root.
 
 Tests
 --
