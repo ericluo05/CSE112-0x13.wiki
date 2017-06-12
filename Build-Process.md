@@ -1,0 +1,1 @@
+only certain folders are copied to dist folder right now 
