@@ -20,7 +20,7 @@ alternatively, make changes to the error messages on server side and make them m
 such that client side can just show it directly to the user
 
 ## Different time zones
-Deal with timezone consistency in frontend and backend when making appointments, check-ins, and extending company subscriptions. 
+Deal with timezone consistency in frontend and backend when making appointments, check-ins, and extending company subscriptions. No offset is taken into account right now, everything is done as UTC time.
 
 ## Authentication
 Nothing is authenticated right now for all the api calls. Anyone can easily destroy the database and tear the site down within hours if they try hard enough.
