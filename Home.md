@@ -1,6 +1,8 @@
+Project is built off existing [EmissaryWst](https://github.com/lelandtran/EmissaryWST/) repo
+
 Working with the Github Repository
 ===
-Project is built off existing [EmissaryWst](https://github.com/lelandtran/EmissaryWST/) repo
+
 
 Must Know
 ---
