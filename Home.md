@@ -1,5 +1,7 @@
 Working with the Github Repository
 ===
+Project is built off existing [EmissaryWst](https://github.com/lelandtran/EmissaryWST/) repo
+
 Must Know
 ---
 1. Never develop on the master branch.
