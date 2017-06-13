@@ -3,6 +3,15 @@ base off
 https://github.com/lelandtran/EmissaryWST/wiki/13)-TODO 
 
 
+## Different time zones
+Deal with timezone consistency in frontend and backend when making appointments, check-ins, and extending company subscriptions. No offset is taken into account right now, everything is done as UTC time.
+
+## Authentication
+Nothing is authenticated right now for all the api calls. Anyone can easily destroy the database and tear the site down within hours if they try hard enough.
+
+## Form Builder
+...
+
 
 ## Error Code
 Define an error code documentation for frontend to deal of the different kind of errors that can happen from the backend errors in order to improve the different error messages to show to the users.
@@ -18,11 +27,3 @@ where as code = 1 might meant that duplicate key already exist.
 
 alternatively, make changes to the error messages on server side and make them meaningful enough
 such that client side can just show it directly to the user
-
-## Different time zones
-Deal with timezone consistency in frontend and backend when making appointments, check-ins, and extending company subscriptions. No offset is taken into account right now, everything is done as UTC time.
-
-## Authentication
-Nothing is authenticated right now for all the api calls. Anyone can easily destroy the database and tear the site down within hours if they try hard enough.
-
-## Form Builder
