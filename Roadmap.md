@@ -12,7 +12,7 @@ Example: [MongoDB error codes](https://github.com/mongodb/mongo/blob/v2.4/docs/e
 Simply pass the defined error code through the api call as well back to the frontend.
 So, returned response would be alone the line of something like this
 
-res.statusCode(400).json({code: 1, error:"CanNotSave"});
+res.statusCode(400).json({code: 1, error:"Can Not Save"});
 
 where as code = 1 might meant that duplicate key already exist.
 
