@@ -2,64 +2,60 @@
 ```
 ├── README.md             - README
 |                           
-├── bower.json            - Package manifest file for Bower
-├── config.codekit        - CodeKit configuration file
-├── karma.config.js       - Config settings for karma
 ├── newrelic.js           - New Relic settings for app health monitoring
 ├── package.json          - Application dependencies 
-├── Procfile              - Commands by application on Heroku
 |
 ├── client/               - Front end files 
-├── gulp/                 - Automation gulp scripts for build and testing 
-├── routes/               - Slack integration found here
-└── server/               - Back end files; main application(app.js) and routing
-                            found here
-```
-## Client (any unlisted folders are third-party or legacy files)
-```
-├── assets              - Folder containing all assets related to front end
-|   ├── native          - Custom CSS and Javascript found here
-|   └── views           - Views for the application
-└── test                - Folder containing all tests for front end
-    └── selenium        - Folder containing Selenium script to run tests during
-                          deployment
+├── config/               - config files for packages (jsdoc, nightwatch etc)
+├── coverage/             - test coverage web pages, generate through "gulp api" command 
+├── dist/                 - distribution folder(minify css, uglify html etc), generated through "gulp build" command 
+├── doc/                  - contains generated jsdoc / apiDoc documentation
+├── drivers/              - contains drivers for add-on (just nightwatch / saucelab proxy right now)
+├── gulp/                 - automation gulp scripts for build and testing 
+├── server/               - Back end files, main application, routings
+├── test/                 - test files
+└── utility/              - miscellaneous files
 
 ```
+## Client 
+```
+├── .eslintrc.js         - eslint rules for client folder
+|
+├── html/                - html files
+├── images/              - image files
+├── js/                  - javascript files
+|    └── js_lib/         - js library / vendor files
+├── stylesheets/         - css files
+|    └── lib/            - css library / vendor files + fonts
+└── views/               - ejs files
+```
+## Doc
+```
+├── api/                 - api documentation using apiDoc
+└── lib-doc/             - server js documentation using JSDoc
+```
+
 ## Server
 ```
-├── app.js              - Gets all routes with `requires('./routes')`
-├── routes.js           - Main application routes
+├── .eslintrc.js         - eslint rules for server folder
+├── app.js               - Gets all routes with `requires('./routes')`
 |
-├── config              - Configuration files for database, schemas, and logs
-├── models              - Database schema
-│   ├── Appointment
-│   ├── Company
-│   ├── Employee
-│   ├── Theme
-│   └── VisitorList
-├── notifications       - Non-functional; sends email and text notifications
-├── routes              - Folder containing routes
-│   ├── home.js         - Redirects to visitors.html
-│   ├── appointment            
-│   ├── company         
-│   ├── employee        
-│   ├── form            
-│   ├── payment         
-│   ├── theme           
-│   └── visitorList     
-├── socket              - Updates patient queue in real time
-└── test                - Back end tests
+├── config/              - Configuration files for database, schemas, and logs
+├── data/                - put data files here, ex: data for testing phone number validation
+├── lib/                 - library / general purpose js files 
+├── models/              - Database schema
+├── notifications/       - Non-functional; sends email and sms notifications
+├── routes/              - Folder containing routes 
+└── socket/              - Updates patient queue in real time with socket.io
 ```
-## Routing Structure (within server/; sans other files)
+
+## Test
 ```
-├── app.js              - Gets all routes with `requires('./routes')`
-└── routes              - Folder containing routes
-    ├── home.js         - Redirects to visitors.html
-    ├── appointment            
-    ├── company         
-    ├── employee        
-    ├── form            
-    ├── payment         
-    ├── theme           
-    └── visitorList 
+├── .eslintrc.js         - eslint rules for test folder
+|
+├── api/                 - api tests using supertest
+├── e2e/                 - e2e tests using nightwatch
+├── route/               - was meant for quick check that all pages are accessible 
+└── unit/                - unit test
 ```
+
