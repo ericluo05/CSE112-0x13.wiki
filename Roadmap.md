@@ -1,7 +1,7 @@
 
 base off 
 https://github.com/lelandtran/EmissaryWST/wiki/13)-TODO 
-
+## Bugs / Issues
 * Socket.io is setup on server/bin/www, thus existing test for it wouldn't work, try to move it to app.js
 
 ## Different time zones
