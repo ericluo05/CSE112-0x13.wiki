@@ -15,4 +15,4 @@ Integrate with backend, elements can be created from frontend, but not yet saved
 sanitizing it too to prevent XSS attack)
 
 ## Error Messages
-Improve error messages displayed to user.
+Improve error messages displayed to user on frontend, ex: notify user A that the appointment no longer exist when trying to edit it, in the case when user B deleted the appointment before user A clicked save.
