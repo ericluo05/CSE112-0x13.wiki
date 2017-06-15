@@ -2,6 +2,7 @@
 base off 
 https://github.com/lelandtran/EmissaryWST/wiki/13)-TODO 
 
+* Socket.io is setup on server/bin/www, thus existing test for it wouldn't work, try to move it to app.js
 
 ## Different time zones
 Deal with timezone consistency in frontend and backend when making appointments, check-ins, and extending company subscriptions. No offset is taken into account right now, everything is done as UTC time.
@@ -10,8 +11,8 @@ Deal with timezone consistency in frontend and backend when making appointments,
 Nothing is authenticated right now for all the api calls. Anyone can easily destroy the database and tear the site down within hours if they try hard enough.
 
 ## Form Builder
-...
-
+Integrate with backend, elements can be created from frontend, but not yet saved to database (might wanna consider about 
+sanitizing it too to prevent XSS attack)
 
 ## Error Code
 Define an error code documentation for frontend to deal of the different kind of errors that can happen from the backend errors in order to improve the different error messages to show to the users.
